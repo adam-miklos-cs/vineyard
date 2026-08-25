@@ -1,0 +1,14 @@
+# Compiled objects and executables
+*.o
+a.out
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+
+# Database files
+data
+
+# OS generated files
+.DS_Store
